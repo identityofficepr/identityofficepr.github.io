@@ -17,3 +17,9 @@
 
 /* Force text-style arrow symbols on mobile rather than emoji glyphs. */
 @media(max-width:760px){.directional::after{content:"→";font-family:Arial,Helvetica,sans-serif;font-variant-emoji:text;font-weight:400}}
+
+.service-rates{grid-template-columns:repeat(4,minmax(0,1fr))}
+.service-rates .service-price{font-weight:700;color:inherit;margin:18px 0 14px}
+.service-rate-note{margin-top:28px}
+@media(max-width:1050px){.service-rates{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:675px){.service-rates{grid-template-columns:1fr}}
