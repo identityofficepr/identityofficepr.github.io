@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://identityofficepr.github.io/stories/idris-elba-above-the-below-capsule-thriller/</loc>
+    <news:news>
+      <news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-04T09:24:02+02:00</news:publication_date>
+      <news:title>Idris Elba’s space thriller gets more claustrophobic after it lands</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://identityofficepr.github.io/stories/lana-del-rey-calico-christmas-holiday-single/</loc>
+    <news:news>
+      <news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-04T09:24:02+02:00</news:publication_date>
+      <news:title>Lana Del Rey made a Christmas single. Of course it’s called “Calico Christmas.”</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://identityofficepr.github.io/stories/ulta-nfl-beauty-retail-partnership-rights/</loc>
+    <news:news>
+      <news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-04T09:24:02+02:00</news:publication_date>
+      <news:title>The NFL just got a beauty partner. Here’s what Ulta bought.</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://identityofficepr.github.io/anatomy/anatomy-hellofresh-hbo-harry-potter-dinner-campaign/</loc>
     <news:news>
       <news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication>
@@ -238,54 +262,6 @@
       <news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-03</news:publication_date>
       <news:title>Zara and Kolor asked how far a basic can bend</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://identityofficepr.github.io/anatomy/anatomy-rockefeller-center-tree-lighting-2026-broadcast/</loc>
-    <news:news>
-      <news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>The anatomy of Rockefeller Center’s tree lighting.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://identityofficepr.github.io/stories/cyber-monday-2026-adobe-15-6-billion-ai-referrals/</loc>
-    <news:news>
-      <news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Cyber Monday hit $15.6 billion. The AI shopping numbers need a closer read.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://identityofficepr.github.io/stories/nyfcc-2026-you-can-see-everything-best-film/</loc>
-    <news:news>
-      <news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>New York critics gave their top film prize to a documentary about Elizabeth Holmes.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://identityofficepr.github.io/stories/pantone-aqua-splash-color-of-the-year-2027-design/</loc>
-    <news:news>
-      <news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Pantone chose Aqua Splash for 2027. Here’s what a color forecast actually does.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://identityofficepr.github.io/stories/spotify-wrapped-2026-ella-langley-us-bad-bunny/</loc>
-    <news:news>
-      <news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Ella Langley led Spotify’s U.S. songs in 2026. Bad Bunny led the world’s artists.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://identityofficepr.github.io/stories/tinder-year-in-swipe-2026-personal-dating-recap/</loc>
-    <news:news>
-      <news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Tinder turned a year of swiping into a shareable recap.</news:title>
     </news:news>
   </url>
 </urlset>
