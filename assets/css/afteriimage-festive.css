@@ -1,0 +1,13 @@
+.festive-greeting {
+  box-sizing: border-box;
+  width: min(33rem, calc(100% - 2rem));
+  border: 1px solid #ac7955;
+  background: #f8e7cd;
+  color: #551c2c;
+  padding: clamp(1.5rem, 5vw, 3rem);
+  text-align: center;
+}
+.festive-greeting::backdrop { background: rgb(25 16 21 / 52%); }
+.festive-greeting h2 { font: 400 clamp(2rem, 7vw, 3.4rem)/1 Georgia, serif; margin: .5em 0; }
+.festive-greeting a { color: inherit; display: inline-block; margin-top: 1rem; text-decoration: underline; }
+.festive-greeting button { position: absolute; top: .5rem; right: .5rem; width: 44px; height: 44px; font-size: 1.5rem; color: inherit; background: transparent; border: 0; cursor: pointer; }
