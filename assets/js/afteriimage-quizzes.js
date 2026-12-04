@@ -17,7 +17,7 @@
   const share = root.querySelector('[data-share]');
   const shareStatus = root.querySelector('[data-share-status]');
   let shareText = '';
-  let index = 0;
+  let index = 0; let credited = false;
 
   function showQuestion(focus) {
     const [question, choices] = quiz.questions[index];
@@ -53,6 +53,17 @@
   }
 
   function showResult() {
+    if (!credited) {
+      credited = true;
+      try {
+        const key='afteriimage-game-points-v1';
+        const receipts=JSON.parse(localStorage.getItem(key)||'[]');
+        const points=quiz.trivia?10+answers.filter((a,i)=>a===quiz.questions[i][2]).length:15;
+        receipts.push({name:quiz.reflection?'Private reflection':quiz.title,points,date:new Date().toISOString()});
+        localStorage.setItem(key,JSON.stringify(receipts));
+        if(shareStatus)shareStatus.textContent='+'+points+' GAME POINTS earned.';
+      } catch {}
+    }
     let title, description, breakdown = [];
     if (quiz.trivia) {
       const score = answers.filter((a, i) => a === quiz.questions[i][2]).length;
@@ -125,7 +136,7 @@
     showQuestion(true);
   });
   restart.addEventListener('click', () => {
-    answers.length = 0;
+    answers.length = 0; credited = false;
     index = 0;
     showQuestion(true);
   });
