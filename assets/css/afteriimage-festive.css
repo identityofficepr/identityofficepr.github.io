@@ -1,13 +1,62 @@
 .festive-greeting {
   box-sizing: border-box;
-  width: min(33rem, calc(100% - 2rem));
-  border: 1px solid #ac7955;
-  background: #f8e7cd;
-  color: #551c2c;
-  padding: clamp(1.5rem, 5vw, 3rem);
+  width: min(53rem, calc(100% - 1.5rem));
+  max-height: calc(100dvh - 1.5rem);
+  border: 1px solid #e8acaa;
+  border-radius: 1.6rem;
+  color: #fff5ee;
+  background: radial-gradient(ellipse at 50% 0%, #ab4661, #741e3e 58%, #42152e);
+  padding: clamp(2.5rem, 8vw, 5.25rem) clamp(1rem, 8vw, 5rem);
+  box-shadow: 0 24px 95px #230d24a3;
   text-align: center;
+  overflow: auto;
 }
-.festive-greeting::backdrop { background: rgb(25 16 21 / 52%); }
-.festive-greeting h2 { font: 400 clamp(2rem, 7vw, 3.4rem)/1 Georgia, serif; margin: .5em 0; }
-.festive-greeting a { color: inherit; display: inline-block; margin-top: 1rem; text-decoration: underline; }
-.festive-greeting button { position: absolute; top: .5rem; right: .5rem; width: 44px; height: 44px; font-size: 1.5rem; color: inherit; background: transparent; border: 0; cursor: pointer; }
+.festive-greeting::backdrop { background: rgb(32 13 29 / 67%); }
+.festive-card { position: relative; padding: 1rem .35rem; }
+.festive-card .eyebrow { color: #ffd4df; letter-spacing: .23em; }
+.festive-greeting h2 {
+  font: italic 400 clamp(2.9rem, 9vw, 6.5rem)/.96 Georgia, serif;
+  margin: .23em auto;
+  max-width: 8ch;
+  text-wrap: balance;
+}
+.festive-greeting a {
+  display: inline-block;
+  margin-top: 1.25rem;
+  padding: .85rem 1.25rem;
+  border-radius: 2rem;
+  color: #59152e;
+  background: #ffe0e8;
+  font-weight: 700;
+}
+.festive-greeting button {
+  position: absolute;
+  z-index: 2;
+  top: .55rem;
+  right: .55rem;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #ffc5d28c;
+  border-radius: 50%;
+  font-size: 1.65rem;
+  color: inherit;
+  background: #55152e;
+  cursor: pointer;
+}
+.festive-snow { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.festive-snow span {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  font-size: var(--size);
+  color: #ffdbe5;
+  opacity: .64;
+  animation: festive-drift 6s ease-in-out var(--delay) 2 alternate both;
+}
+@keyframes festive-drift {
+  from { transform: translate(-5px, -12px) rotate(-12deg); }
+  to { transform: translate(11px, 18px) rotate(13deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .festive-snow span { animation: none; }
+}

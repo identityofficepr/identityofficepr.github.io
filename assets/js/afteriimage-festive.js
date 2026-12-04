@@ -1,5 +1,5 @@
 const greeting = document.querySelector('.festive-greeting');
-const key = 'afteriimage-festive-2026-seen';
+const key = 'afteriimage-festive-2026-v2-seen';
 const now = Date.now();
 if (greeting && now >= Date.parse('2026-12-01T00:00:00+02:00') &&
     now < Date.parse('2027-01-07T00:00:00+02:00')) {
