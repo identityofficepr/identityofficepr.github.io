@@ -215,3 +215,10 @@ body.afteriimage-article .article .story-feature-image,body.afteriimage-article 
 .ai-quiz-note{max-width:48rem;font-size:14px;line-height:1.55;margin:24px 0}
 .ai-quiz-card:focus-visible,.ai-quiz-panel :focus-visible{outline:3px solid #4a374e;outline-offset:3px}
 @media(max-width:600px){.ai-quiz-directory{grid-template-columns:1fr}}
+
+
+/* Sourced editorial photography: keep desktop presentation at the same restrained reading size as mobile. */
+@media(min-width:761px){
+body.afteriimage-article main#app>.article>figure:not(.story-feature-image):not(.original-feature-image){width:min(100%,330px)!important;max-width:330px!important;margin:28px auto!important;float:none!important}
+body.afteriimage-article main#app>.article>figure:not(.story-feature-image):not(.original-feature-image) img{display:block;width:100%!important;max-width:100%!important;height:auto!important;object-fit:contain}
+}
