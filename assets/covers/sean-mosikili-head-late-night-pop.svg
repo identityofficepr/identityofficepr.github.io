@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+<title id="title">SĒAN MOSIKILI — HEAD</title><desc id="desc">Editorial typographic artwork in deep burgundy and black, featuring the title HEAD.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#160c13"/><stop offset=".52" stop-color="#4b1028"/><stop offset="1" stop-color="#100b10"/></linearGradient><radialGradient id="glow"><stop offset="0" stop-color="#c52f5b" stop-opacity=".65"/><stop offset="1" stop-color="#c52f5b" stop-opacity="0"/></radialGradient></defs>
+<rect width="900" height="1200" fill="url(#bg)"/><ellipse cx="480" cy="570" rx="460" ry="500" fill="url(#glow)"/>
+<path d="M0 870 C180 760 270 960 450 840 S720 720 900 820" fill="none" stroke="#f2dbe1" stroke-opacity=".28" stroke-width="2"/>
+<path d="M0 900 C180 790 270 990 450 870 S720 750 900 850" fill="none" stroke="#f2dbe1" stroke-opacity=".14" stroke-width="1"/>
+<text x="62" y="92" fill="#f7e9eb" font-family="Arial,sans-serif" font-size="22" letter-spacing="7">AFTERIIMAGE.</text>
+<text x="64" y="170" fill="#e8cbd3" font-family="Arial,sans-serif" font-size="17" letter-spacing="5">MUSIC / ARTIST PROFILE</text>
+<text x="55" y="650" fill="#fff7f8" font-family="Georgia,serif" font-size="228" letter-spacing="-15">HEAD</text>
+<text x="68" y="720" fill="#f0dbe1" font-family="Arial,sans-serif" font-size="25" letter-spacing="8">SĒAN MOSIKILI</text>
+<text x="68" y="1080" fill="#e8cbd3" font-family="Arial,sans-serif" font-size="18" letter-spacing="5">LATE-NIGHT POP / SIREN POP</text>
+<text x="68" y="1130" fill="#e8cbd3" font-family="Arial,sans-serif" font-size="14" letter-spacing="4">THE NEXT ERA</text>
+</svg>
