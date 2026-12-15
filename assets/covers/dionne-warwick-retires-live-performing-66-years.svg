@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#171a2b"/><stop offset=".58" stop-color="#34263a"/><stop offset="1" stop-color="#70443f"/></linearGradient><linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#c9a77b" stop-opacity=".1"/><stop offset=".5" stop-color="#f0d5a7"/><stop offset="1" stop-color="#c9a77b" stop-opacity=".1"/></linearGradient></defs>
+<rect width="900" height="1200" fill="url(#bg)"/>
+<rect x="38" y="38" width="824" height="1124" fill="none" stroke="#d6b88c" stroke-width="1.5"/>
+<text x="72" y="100" fill="#f5eee3" font-family="Arial,sans-serif" font-size="29" letter-spacing="7">AFTERIIMAGE.</text>
+<text x="828" y="100" fill="#d9bd98" font-family="Arial,sans-serif" font-size="13" text-anchor="end" letter-spacing="3">MUSIC / CULTURE</text>
+<path d="M80 330 C145 330 145 270 210 270 S275 390 340 390 S405 220 470 220 S535 365 600 365 S665 285 730 285 S795 330 820 330" fill="none" stroke="url(#line)" stroke-width="3"/>
+<path d="M80 354 C145 354 145 310 210 310 S275 370 340 370 S405 265 470 265 S535 345 600 345 S665 315 730 315 S795 354 820 354" fill="none" stroke="#c8a77f" stroke-opacity=".35" stroke-width="1"/>
+<text x="72" y="500" fill="#f0d8b7" font-family="Georgia,serif" font-size="25" font-style="italic">A final bow, on her own terms</text>
+<text x="64" y="650" fill="#fff8ee" font-family="Georgia,serif" font-size="112" letter-spacing="-5">OVER</text>
+<text x="64" y="770" fill="#fff8ee" font-family="Georgia,serif" font-size="112" letter-spacing="-5">&amp; OUT.</text>
+<line x1="72" y1="825" x2="828" y2="825" stroke="#d6b88c" stroke-width="1"/>
+<text x="74" y="885" fill="#f0d8b7" font-family="Arial,sans-serif" font-size="23" letter-spacing="4">DIONNE WARWICK</text>
+<text x="74" y="940" fill="#e7d8c7" font-family="Arial,sans-serif" font-size="18" letter-spacing="3">66 YEARS ON STAGE</text>
+<text x="74" y="1090" fill="#d7c2a6" font-family="Arial,sans-serif" font-size="15" letter-spacing="3">THE VOICE REMAINS.</text>
+<text x="828" y="1090" fill="#d7c2a6" font-family="Arial,sans-serif" font-size="15" text-anchor="end" letter-spacing="3">15 DEC 2026</text>
+</svg>
