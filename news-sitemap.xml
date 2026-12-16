@@ -2,10 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
     <loc>https://identityofficepr.github.io/stories/dionne-warwick-retires-live-performing-66-years/</loc>
-    <news:news>
-      <news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-15T21:03:07+02:00</news:publication_date>
-      <news:title>Dionne Warwick is leaving the stage after 66 years. The songs remain in motion.</news:title>
-    </news:news>
+    <news:news><news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-15T21:03:07+02:00</news:publication_date><news:title>Dionne Warwick is leaving the stage after 66 years. The songs remain in motion.</news:title></news:news>
+  </url>
+  <url>
+    <loc>https://identityofficepr.github.io/stories/google-lyria-4-ai-music-studio-editing-december-2026/</loc>
+    <news:news><news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-16T21:04:00+02:00</news:publication_date><news:title>Google’s new Lyria 4 wants to work inside the song, not just generate one.</news:title></news:news>
+  </url>
+  <url>
+    <loc>https://identityofficepr.github.io/stories/sag-aftra-netflix-agreement-residuals-december-2026/</loc>
+    <news:news><news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-16T21:04:00+02:00</news:publication_date><news:title>SAG-AFTRA’s Netflix deal adds an estimated $33 million in residuals. Here is where it goes.</news:title></news:news>
   </url>
 </urlset>
