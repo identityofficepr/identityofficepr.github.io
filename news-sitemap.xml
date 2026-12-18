@@ -1,19 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-  <url>
-    <loc>https://identityofficepr.github.io/stories/dionne-warwick-retires-live-performing-66-years/</loc>
-    <news:news><news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-15T21:03:07+02:00</news:publication_date><news:title>Dionne Warwick is leaving the stage after 66 years. The songs remain in motion.</news:title></news:news>
-  </url>
-  <url>
-    <loc>https://identityofficepr.github.io/stories/google-lyria-4-ai-music-studio-editing-december-2026/</loc>
-    <news:news><news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-16T21:03:00+02:00</news:publication_date><news:title>Google’s new Lyria 4 wants to work inside the song, not just generate one.</news:title></news:news>
-  </url>
-  <url>
-    <loc>https://identityofficepr.github.io/stories/sag-aftra-netflix-agreement-residuals-december-2026/</loc>
-    <news:news><news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-16T21:03:00+02:00</news:publication_date><news:title>SAG-AFTRA’s Netflix deal adds an estimated $33 million in residuals. Here is where it goes.</news:title></news:news>
-  </url>
-  <url>
-    <loc>https://identityofficepr.github.io/stories/jimmy-kimmel-abc-renewal-budget-cuts-late-night-december-2026/</loc>
-    <news:news><news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-17T20:57:29+02:00</news:publication_date><news:title>Jimmy Kimmel is staying at ABC through 2028. The summer reruns tell the other half of the story.</news:title></news:news>
-  </url>
+  <url><loc>https://identityofficepr.github.io/stories/google-lyria-4-ai-music-studio-editing-december-2026/</loc><news:news><news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-16T21:03:00+02:00</news:publication_date><news:title>Google’s new Lyria 4 wants to work inside the song, not just generate one.</news:title></news:news></url>
+  <url><loc>https://identityofficepr.github.io/stories/sag-aftra-netflix-agreement-residuals-december-2026/</loc><news:news><news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-16T21:03:00+02:00</news:publication_date><news:title>SAG-AFTRA’s Netflix deal adds an estimated $33 million in residuals. Here is where it goes.</news:title></news:news></url>
+  <url><loc>https://identityofficepr.github.io/stories/jimmy-kimmel-abc-renewal-budget-cuts-late-night-december-2026/</loc><news:news><news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-17T20:57:29+02:00</news:publication_date><news:title>Jimmy Kimmel is staying at ABC through 2028. The summer reruns tell the other half of the story.</news:title></news:news></url>
+  <url><loc>https://identityofficepr.github.io/stories/reservoir-media-1-2-billion-take-private-music-catalogs-december-2026/</loc><news:news><news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-18T20:55:45+02:00</news:publication_date><news:title>Reservoir Media is going private for $1.2 billion. The music catalog market is still moving.</news:title></news:news></url>
 </urlset>
