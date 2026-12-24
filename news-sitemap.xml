@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://identityofficepr.github.io/stories/britney-spears-justin-timberlake-documentary-privacy-december-2026/</loc>
+    <news:news>
+      <news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T20:57:02+02:00</news:publication_date>
+      <news:title>Britney Spears defended Justin Timberlake. Their story still belongs to both of them.</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://identityofficepr.github.io/stories/rauw-alejandro-family-photos-fatherhood-privacy-december-2026/</loc>
     <news:news>
       <news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication>
@@ -14,14 +22,6 @@
       <news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-22T21:01:31+02:00</news:publication_date>
       <news:title>Mariah Carey’s Christmas hit has spent 25 weeks at No. 1. The chart is now a seasonal institution.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://identityofficepr.github.io/stories/frankie-valli-four-seasons-legacy-dies-92-december-2026/</loc>
-    <news:news>
-      <news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T21:02:55+02:00</news:publication_date>
-      <news:title>Frankie Valli’s voice outlived the charts. The Four Seasons singer dies at 92.</news:title>
     </news:news>
   </url>
 </urlset>
