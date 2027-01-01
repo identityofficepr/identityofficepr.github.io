@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-  <url><loc>https://identityofficepr.github.io/stories/mariah-carey-christmas-hot-100-49-holiday-songs-2026/</loc><news:news><news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-31T21:02:25+02:00</news:publication_date><news:title>Christmas music took 49 of the Hot 100’s top 100 spots. Mariah Carey still leads.</news:title></news:news></url>
-  <url><loc>https://identityofficepr.github.io/stories/ye-hurricane-final-copyright-judgment-438558-december-2026/</loc><news:news><news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-30T20:57:05+02:00</news:publication_date><news:title>Ye’s $438,558 ‘Hurricane’ judgment is final. The sample never made the album.</news:title></news:news></url>
+  <url>
+    <loc>https://identityofficepr.github.io/stories/alicia-keys-2027-grammys-host-third-time-abc-return/</loc>
+    <news:news><news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication><news:publication_date>2027-01-01T20:57:11+02:00</news:publication_date><news:title>Alicia Keys is hosting the Grammys for a third time. The week around her is the bigger story.</news:title></news:news>
+  </url>
+  <url>
+    <loc>https://identityofficepr.github.io/stories/mariah-carey-christmas-hot-100-49-holiday-songs-2026/</loc>
+    <news:news><news:publication><news:name>AFTERIIMAGE.</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-31T21:02:25+02:00</news:publication_date><news:title>Christmas music took 49 of the Hot 100’s top 100 spots. Mariah Carey still leads.</news:title></news:news>
+  </url>
 </urlset>
